@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+Allow: /
+Sitemap: https://o-ciper.github.io/ags/sitemap.xml
